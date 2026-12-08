@@ -1,5 +1,7 @@
 # Economist Chart Style (`economist-chart-style-en`)
 
+**English** | [简体中文](./README.zh-CN.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](./scripts/economist_theme.py)
 [![R 4.0+ / ggplot2](https://img.shields.io/badge/R-4.0%2B%20%7C%20ggplot2-276DC3.svg)](./scripts/economist_theme.R)
@@ -12,16 +14,9 @@ An open-source **Agent Skill** and reusable **Python (`matplotlib`) / R (`ggplot
 
 ## Visual Showcase
 
-All figures below are generated directly with this skill's [`economist_theme.py`](./scripts/economist_theme.py) and visually verified against the [15-point QA checklist](./references/critique-checklist.md):
+Generated directly with [`economist_theme.py`](./scripts/economist_theme.py) ([`examples/example_line_tfr.py`](./examples/example_line_tfr.py)) and visually verified against the [15-point QA checklist](./references/critique-checklist.md):
 
-### 1. Multi-Series Time Series with Threshold & Direct Labels (Real Data)
 ![East Asia Total Fertility Rate 2000–2025](./assets/showcase_tfr_line.png)
-
-### 2. Ranked Horizontal Bar Chart with Top X-Axis & Focal Row Highlight
-![Ranked Horizontal Bar Chart](./assets/showcase_hbar_ranked.png)
-
-### 3. Annotated Scatter Plot on Warm Paper Canvas with Concentric Outlier Ring
-![Annotated Scatter Plot](./assets/showcase_scatter_outlier.png)
 
 ---
 
