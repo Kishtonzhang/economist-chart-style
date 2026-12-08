@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# macOS / Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary test outputs
+tests/out/
